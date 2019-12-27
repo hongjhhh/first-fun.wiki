@@ -1,7 +1,6 @@
 Welcome to the first-fun wiki!
 Coming soon!
-
-
+<pre>
               ii.                                         ;9ABH,
              SA391,                                    .r9GG35&G
              &#ii13Gh;                               i3X31i;:,rB1
@@ -39,3 +38,4 @@ Coming soon!
             8B;.,,,,,,,.,.....          .           ..   .:;;;;iirrsss111h
            i@5,:::,,,,,,,,.... .                   . .:::;;;;;irrrss111111
            9Bi,:,,,,......                        ..r91;;;;;iirrsss1ss1111
+</pre>
